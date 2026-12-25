@@ -1,0 +1,49 @@
+<svg xmlns="http://w3.org" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Wrapped CAEL (WCAEL) Icon">
+  <defs>
+    <radialGradient id="wcaelBg" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="55%" stop-color="#0f173a"/>
+      <stop offset="100%" stop-color="#050918"/>
+    </radialGradient>
+
+    <!-- إطار مزدوج بلون فيروزي/سماوي لتمييز الـ Wrapped Token -->
+    <linearGradient id="wcaelRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+
+    <linearGradient id="wcaelOrbit" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#5eead4"/>
+    </linearGradient>
+
+    <linearGradient id="wcaelChevL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+
+    <linearGradient id="wcaelChevR" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- الدائرة الخارجية المتناسقة مع USDT و USDC -->
+  <circle cx="128" cy="128" r="120" fill="url(#wcaelBg)" stroke="url(#wcaelRing)" stroke-width="6"/>
+
+  <!-- حلقة تغليف داخلية (Wrapped Ring) -->
+  <circle cx="128" cy="128" r="106" fill="none" stroke="url(#wcaelRing)" stroke-width="2" stroke-dasharray="10 6" opacity="0.65"/>
+
+  <!-- المدار الخلفي -->
+  <path d="M 44 132 C 80 94, 176 94, 212 132" fill="none" stroke="#38bdf8" stroke-width="12" stroke-linecap="round" opacity="0.25"/>
+
+  <!-- السهم المركزي ثلاثي الأبعاد -->
+  <polygon points="128,74 128,136 86,158" fill="url(#wcaelChevL)"/>
+  <polygon points="128,74 170,158 128,136" fill="url(#wcaelChevR)"/>
+
+  <!-- المدار الأمامي -->
+  <path d="M 38 138 C 78 184, 178 184, 218 138" fill="none" stroke="#050918" stroke-width="22" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 38 138 C 78 184, 178 184, 218 138" fill="none" stroke="url(#wcaelOrbit)" stroke-width="15" stroke-linecap="round"/>
+</svg>

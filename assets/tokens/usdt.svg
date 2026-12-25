@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="USDT Icon">
+  <defs>
+    <radialGradient id="usdtBg" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="55%" stop-color="#26A17B"/>
+      <stop offset="100%" stop-color="#136f53"/>
+    </radialGradient>
+    <linearGradient id="usdtBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#064e3b" stop-opacity="0.4"/>
+    </linearGradient>
+    <filter id="usdtShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#064e3b" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- الدائرة الأساسية بتدرج ثلاثي الأبعاد -->
+  <circle cx="128" cy="128" r="120" fill="url(#usdtBg)"/>
+
+  <!-- إطار إضاءة داخلي -->
+  <circle cx="128" cy="128" r="118.5" fill="none" stroke="url(#usdtBorder)" stroke-width="3"/>
+
+  <!-- رمز التيثر مع ظل خفيف -->
+  <path fill="#FFFFFF" filter="url(#usdtShadow)" d="M143.5 137.4c-.9.1-5.6.4-16.1.4-8.4 0-14.3-.3-16.4-.4-32.3-1.4-56.4-7-56.4-13.7 0-6.7 24.1-12.3 56.4-13.7v21.8c2.1.2 8.2.5 16.5.5 10 0 15-.4 16-.5v-21.8c32.2 1.4 56.3 7 56.3 13.7 0 6.7-24.1 12.3-56.3 13.7zm0-29.7V88.2h45.3V58.6H67.3v29.6h45.3v19.5c-36.6 1.7-64.1 8.9-64.1 17.6s27.5 15.9 64.1 17.6v63h30.9v-63c36.5-1.7 64-8.9 64-17.6s-27.5-15.9-64-17.6z"/>
+</svg>

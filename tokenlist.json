@@ -1,0 +1,57 @@
+{
+  "name": "Caelestium Network Registry",
+  "timestamp": "2026-12-25T20:19:00Z",
+  "version": { "major": 1, "minor": 0, "patch": 0 },
+  "network": {
+    "name": "Caelestium Mainnet",
+    "chainId": 21321,
+    "nativeCurrency": {
+      "name": "Caelestium",
+      "symbol": "CAEL",
+      "decimals": 18
+    },
+    "rpcUrl": "https://rpc.caelestium.homes",
+    "explorerUrl": "https://explorer.caelestium.homes",
+    "dexUrl": "http://dex.caelestium.homes",
+    "portalUrl": "https://officiel.caelestium.homes"
+  },
+  "coreContracts": {
+    "WCAEL": "0xB4350ADd3Bf866b717207f4770A1d8ADd307ff66",
+    "CaelFactory": "0x28440DC34fEd2fa93BF7f4d818a33F791f59cFE8",
+    "CaelRouter": "0xaCDcF6Ee784510cC362A4d13bD73f55Ba9e7E6c9",
+    "CaelOracle": "0xbd6915EbfBE938C4420aFf0464703aDb04fdA2b2"
+  },
+  "tokens": [
+    {
+      "chainId": 21321,
+      "address": "0xB4350ADd3Bf866b717207f4770A1d8ADd307ff66",
+      "name": "Wrapped CAEL",
+      "symbol": "WCAEL",
+      "decimals": 18,
+      "logoURI": "https://officiel.caelestium.homes/assets/tokens/wcael.svg"
+    },
+    {
+      "chainId": 21321,
+      "address": "0xbDf3024B7696e2c82F755FB854a7e78A762ac08D",
+      "name": "Bridged Tether USD",
+      "symbol": "USDT",
+      "decimals": 18,
+      "logoURI": "https://officiel.caelestium.homes/assets/tokens/usdt.svg",
+      "pairWithWCAEL": "0x53946c8DF5EBa2EbCf50F563e11F27F73529EB74",
+      "bridge": {
+        "originChainId": 56,
+        "originChainName": "BNB Smart Chain",
+        "vaultAddress": "0xCe1d8aFF59773CF16aDa3032d86E965a6C9D0FeB",
+        "underlyingToken": "0x55d398326f99059fF775485246999027B3197955"
+      }
+    },
+    {
+      "chainId": 21321,
+      "address": "0xc21bA5ADa81F539f592bbcDD83B776a8B6a38E33",
+      "name": "Cael USDC",
+      "symbol": "USDC",
+      "decimals": 18,
+      "logoURI": "https://officiel.caelestium.homes/assets/tokens/usdc.svg"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="CAEL Wallet Icon Master">
+  <defs>
+    <!-- تدرج الخلفية بعمق ليلي غني -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050918"/>
+      <stop offset="50%" stop-color="#0d1536"/>
+      <stop offset="100%" stop-color="#1b1847"/>
+    </linearGradient>
+
+    <!-- إضاءة محيطية خلف النواة -->
+    <radialGradient id="ambientGlow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#6366f1" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#050918" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- تدرج الإطار الزجاجي الخارجي (إضاءة من الأعلى لليسار) -->
+    <linearGradient id="glassBorderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.18"/>
+    </linearGradient>
+
+    <!-- تدرج المدار الأمامي -->
+    <linearGradient id="orbitFrontGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#5eead4"/>
+    </linearGradient>
+
+    <!-- تدرج المدار الخلفي -->
+    <linearGradient id="orbitBackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <!-- تدرج النواة الداخلي -->
+    <radialGradient id="coreGrad" cx="40%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#24385e"/>
+      <stop offset="60%" stop-color="#0f1933"/>
+      <stop offset="100%" stop-color="#060b1c"/>
+    </radialGradient>
+
+    <!-- تدرج إطار النواة -->
+    <linearGradient id="coreStrokeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+
+    <!-- تدرج الجناح الأيسر للسهم (مضاء) -->
+    <linearGradient id="chevronLeftGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+
+    <!-- تدرج الجناح الأيمن للسهم (ظل خفيف لخلق بعد ثلاثي الأبعاد) -->
+    <linearGradient id="chevronRightGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+
+    <!-- توهج متوازن للمدار الأمامي -->
+    <filter id="orbitGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 1. الخلفية الأساسية -->
+  <rect width="256" height="256" rx="64" fill="url(#bgGrad)"/>
+  <rect width="256" height="256" rx="64" fill="url(#ambientGlow)"/>
+
+  <!-- 2. إطار زجاجي خارجي بإضاءة متدرجة -->
+  <rect x="1.5" y="1.5" width="253" height="253" rx="62.5"
+        fill="none"
+        stroke="url(#glassBorderGrad)"
+        stroke-width="1.5"/>
+
+  <!-- 3. المدار الخلفي -->
+  <path d="M 36 132 C 76 90, 180 90, 220 132"
+        fill="none"
+        stroke="url(#orbitBackGrad)"
+        stroke-width="14"
+        stroke-linecap="round"/>
+
+  <!-- 4. النواة المركزية -->
+  <circle cx="128" cy="128" r="52"
+          fill="url(#coreGrad)"
+          stroke="url(#coreStrokeGrad)"
+          stroke-width="4.5"/>
+
+  <!-- حلقة تقنية داخلية رفيعة جداً داخل النواة -->
+  <circle cx="128" cy="128" r="45"
+          fill="none"
+          stroke="#7dd3fc"
+          stroke-width="0.75"
+          stroke-opacity="0.22"/>
+
+  <!-- انعكاس ضوئي علوي داخل النواة -->
+  <path d="M 94 102 A 43 43 0 0 1 162 102"
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        opacity="0.28"/>
+
+  <!-- 5. السهم المركزي المقسوم (3D Faceted Chevron) -->
+  <g>
+    <!-- النصف الأيسر المضيء -->
+    <polygon points="128,86 128,136 92,153"
+             fill="url(#chevronLeftGrad)"/>
+    <!-- النصف الأيمن ذو العمق اللوني -->
+    <polygon points="128,86 164,153 128,136"
+             fill="url(#chevronRightGrad)"/>
+    <!-- خط التقاء المركزي لإبراز الحدة -->
+    <line x1="128" y1="86" x2="128" y2="136"
+          stroke="#ffffff"
+          stroke-width="0.8"
+          stroke-opacity="0.6"/>
+  </g>
+
+  <!-- 6. طبقة الفصل الداكنة للمدار الأمامي -->
+  <path d="M 28 138 C 74 188, 182 188, 228 138"
+        fill="none"
+        stroke="#050918"
+        stroke-width="25"
+        stroke-linecap="round"
+        opacity="0.6"/>
+
+  <!-- 7. القوس المضيء للمدار الأمامي -->
+  <path d="M 28 138 C 74 188, 182 188, 228 138"
+        fill="none"
+        stroke="url(#orbitFrontGrad)"
+        stroke-width="18"
+        stroke-linecap="round"
+        filter="url(#orbitGlow)"/>
+
+  <!-- خط إضاءة زجاجي مصقول فوق المدار -->
+  <path d="M 34 136 C 76 182, 180 182, 222 136"
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        opacity="0.48"/>
+</svg>
